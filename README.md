@@ -4,6 +4,10 @@
 
 Pause puts a five-minute math challenge in front of X, Twitter and Instagram. It runs inside your browser. Command-line tools, API clients and separate scraping browsers keep working.
 
+## Demo
+
+[Watch the 20-second demo](media/demo.mp4). The video uses staged screens and skips steps.
+
 ## How it works
 
 Solve ten problems like **12 × 3 + 150 − 24**. The timer counts only while the challenge has focus. Each question shows a new red warning. The pulse stops when your device requests reduced motion.
