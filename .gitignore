@@ -1,0 +1,5 @@
+.DS_Store
+PauseSafari/
+*.mobileprovision
+*.xcconfig
+*.app/

@@ -1,0 +1,1 @@
+html:not([data-pause-open]) {display:none!important}

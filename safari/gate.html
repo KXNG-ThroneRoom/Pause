@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pause</title>
+<link rel="stylesheet" href="house.css">
+<style>
+body{display:grid;place-items:center;min-height:100vh;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:88px 88px}
+main{width:min(94vw,800px);padding:clamp(16px,4vw,36px);background:var(--paper);border:1px solid var(--line);border-radius:18px}
+header,form{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font:600 22px var(--mono);letter-spacing:-.07em;margin:20px 0 0}
+progress{width:100%;accent-color:var(--accent);height:7px}
+p{color:var(--muted);margin:16px 0}
+label{display:block;font:500 clamp(19px,4vw,28px) var(--mono);margin:15px 0}
+input{min-width:0;width:100%;padding:12px;border-radius:9px;border:1px solid var(--line);font:20px var(--mono);background:var(--inset);color:var(--ink)}
+button{cursor:pointer}button:disabled{opacity:.45}#status{min-height:28px}
+#warning{color:var(--alarm);font:750 clamp(26px,4vw,44px)/1.1 var(--sans);letter-spacing:-.035em;text-wrap:balance;border-left:5px solid currentColor;padding-left:16px}
+@media(prefers-reduced-motion:no-preference){
+  #warning{animation:alarm 2s ease-in-out infinite}
+  @keyframes alarm{50%{opacity:.79;text-shadow:0 0 14px color-mix(in srgb,currentColor 22%,transparent)}}
+}
+</style>
+<main><header><b class="caps" id="site">Pause</b><button class="btn" id="theme">Dark</button></header>
+<p id="warning" aria-live="polite"></p>
+<h1>05:00</h1><progress max="300000" value="0"></progress>
+<p>Stay here for five minutes and solve ten problems. Leaving pauses the clock.</p>
+<div class="eyebrow" id="count"></div>
+
+<label for="answer"></label><form><input id="answer" inputmode="numeric" autocomplete="off" autofocus required><button class="btn primary">Check</button></form>
+<p id="status" role="status"></p>
+<button id="leave" class="btn">Close this tab</button>
+<script src="gate.js"></script></main></html>
