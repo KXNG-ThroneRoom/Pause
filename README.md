@@ -6,7 +6,7 @@ Pause puts a five-minute math challenge in front of X, Twitter and Instagram. It
 
 ## Demo
 
-[Watch the 20-second demo](media/demo.mp4). The video uses staged screens and skips steps.
+[Watch the 20-second launch trailer](media/demo.mp4). The trailer animates a sample challenge and skips steps. Sound on for the original score.
 
 ## How it works
 
