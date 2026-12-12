@@ -1,5 +1,7 @@
 # Pause
 
+![Illustration of the Pause browser extension](media/cover.png)
+
 Pause puts a five-minute math challenge in front of X, Twitter and Instagram. It runs inside your browser. Command-line tools, API clients and separate scraping browsers keep working.
 
 ## How it works
@@ -38,3 +40,7 @@ Run from the repository root with Node.js. These simulate the browser APIs and c
 node tests/chromium.cjs
 node tests/safari.cjs
 ```
+
+## License
+
+[MIT](LICENSE)
